@@ -1,0 +1,59 @@
+/* Валдай Техника — палитра и типографические токены */
+
+:root {
+  /* Поверхности: тёплый бетон и техническая бумага */
+  --paper: #efece6;
+  --paper-raised: #f7f5f0;
+  --paper-sunk: #e3dfd6;
+  --paper-line: #d4cfc3;
+
+  /* Графит и сталь */
+  --ink: #1c1b19;
+  --ink-soft: #43403b;
+  --ink-mute: #5c5850;
+  --steel: #2c3135;
+  --steel-deep: #1d2124;
+  --steel-ink: #f2efe9;
+  --steel-mute: #b8b3a9;
+
+  /* Индустриальные акценты: охра и ржавчина */
+  --rust: #a94822;
+  --rust-hover: #8d3918;
+  --rust-tint: rgba(169, 72, 34, 0.1);
+  --ochre: #b87c24;
+  --ochre-tint: rgba(184, 124, 36, 0.14);
+  --pine: #2e5944;
+  --pine-tint: rgba(46, 89, 68, 0.12);
+
+  /* Линии и авторские тени */
+  --rule: rgba(28, 27, 25, 0.14);
+  --rule-strong: rgba(28, 27, 25, 0.28);
+  --rule-inverse: rgba(242, 239, 233, 0.16);
+  --shadow-sheet: 0 14px 36px -22px rgba(28, 27, 25, 0.28);
+  --shadow-drawer: -18px 0 44px -20px rgba(28, 27, 25, 0.34);
+
+  /* Типографика */
+  --font-display: "Oswald", "Arial Narrow", sans-serif;
+  --font-body: "Golos Text", "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", "Consolas", monospace;
+
+  /* Радиусы: строгая машиностроительная геометрия */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+
+  /* Движение */
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-mid: 320ms;
+  --dur-reveal: 560ms;
+
+  /* Сетка и размеры */
+  --wrap-max: 1320px;
+  --wrap-pad: clamp(18px, 3.2vw, 44px);
+  --header-h: 72px;
+  --touch-min: 44px;
+  --z-header: 40;
+  --z-drawer: 80;
+  --z-toast: 100;
+}

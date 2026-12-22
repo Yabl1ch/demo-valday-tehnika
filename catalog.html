@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог спецтехники — Валдай Техника</title>
+  <meta name="description" content="Фильтрация мини-экскаваторов и мини-погрузчиков по категории, эксплуатационной массе, наличию и формату аренда/покупка.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к каталогу</a>
+
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <a class="brand" href="index.html">
+        <img class="brand__mark" src="assets/img/favicon.svg" alt="" width="36" height="36">
+        <span class="brand__text">
+          <span class="brand__name">Валдай Техника</span>
+          <span class="brand__sub">мини-спецтехника · демо</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <button class="site-nav__toggle" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <span>Меню</span>
+        </button>
+        <ul id="site-menu" class="site-nav__list" popover="auto">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html" aria-current="page">Каталог</a></li>
+          <li><a class="site-nav__link" href="attachments.html">Навесное</a></li>
+          <li><a class="site-nav__link" href="item.html?id=vt-ex26">Карточка</a></li>
+          <li><a class="site-nav__link" href="service.html">Сервис</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="masthead__actions">
+        <a class="masthead__phone" href="tel:+78162604819">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.86 19.86 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.69A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>+7 (8162) 60-48-19</span>
+        </a>
+        <button class="cart-trigger" type="button" data-open-cart>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <path d="M3 6h18"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-trigger__label">Смета</span>
+          <span class="cart-trigger__count" data-cart-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="catalog-heading" class="page-head">
+      <div class="wrap">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span aria-hidden="true">/</span>
+          <span>Каталог техники</span>
+        </nav>
+        <div class="page-head__row">
+          <h1 class="page-head__title">Парк машин</h1>
+          <p class="page-head__lead">
+            Отсейте лишнее по типу шасси, массе и формату сделки. Добавление в смету сохраняется между всеми страницами сайта.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog-board" class="catalog-board">
+      <div class="wrap catalog-layout">
+        <aside class="filters-panel reveal-block">
+          <div class="filters-panel__head">
+            <h2 class="filters-panel__title">Фильтры</h2>
+            <button class="btn btn--outline btn--sm" type="button" data-reset-filters>Сбросить</button>
+          </div>
+
+          <search>
+            <form action="catalog.html" method="get" aria-label="Фильтры каталога техники">
+              <div class="field">
+                <label class="field__label" for="catalog-search">Поиск по индексу или креплению</label>
+                <input class="field__input" type="search" id="catalog-search" name="q" placeholder="Например: Bob-Tach или ВТ-ЭК" autocorrect="off" autocapitalize="none" spellcheck="false">
+              </div>
+
+              <fieldset class="filter-group">
+                <legend>Категория</legend>
+                <label class="field__check"><input type="checkbox" name="category" value="mini-excavator"><span>Мини-экскаваторы</span></label>
+                <label class="field__check"><input type="checkbox" name="category" value="skid-steer"><span>Колёсные мини-погрузчики</span></label>
+                <label class="field__check"><input type="checkbox" name="category" value="track-loader"><span>Гусеничные мини-погрузчики</span></label>
+                <label class="field__check"><input type="checkbox" name="category" value="compact-front"><span>Фронтальные и телескопы</span></label>
+              </fieldset>
+
+              <fieldset class="filter-group">
+                <legend>Эксплуатационная масса</legend>
+                <label class="field__check"><input type="radio" name="weight" value="all" checked><span>Любая масса</span></label>
+                <label class="field__check"><input type="radio" name="weight" value="light"><span>До 2.6 т (узкий заезд)</span></label>
+                <label class="field__check"><input type="radio" name="weight" value="medium"><span>2.7 – 3.7 т (средний класс)</span></label>
+                <label class="field__check"><input type="radio" name="weight" value="heavy"><span>Свыше 3.7 т (тяжёлый класс)</span></label>
+              </fieldset>
+
+              <fieldset class="filter-group">
+                <legend>Формат и наличие</legend>
+                <label class="field__check"><input type="radio" name="format" value="all" checked><span>Все позиции</span></label>
+                <label class="field__check"><input type="radio" name="format" value="in-stock"><span>Только на площадке</span></label>
+                <label class="field__check"><input type="radio" name="format" value="rent"><span>Расчёт в аренду</span></label>
+                <label class="field__check"><input type="radio" name="format" value="sale"><span>Покупка техники</span></label>
+              </fieldset>
+            </form>
+          </search>
+        </aside>
+
+        <div class="reveal-block">
+          <div class="catalog-toolbar">
+            <div id="catalog-count" class="catalog-toolbar__count">Показано позиций: 8 из 8</div>
+            <p id="catalog-status" role="status" class="sr-only"></p>
+            <div class="catalog-toolbar__sort">
+              <label class="field__label" for="catalog-sort" style="white-space:nowrap;">Сортировка</label>
+              <select class="field__select" id="catalog-sort" name="sort">
+                <option value="stock">Сначала в наличии</option>
+                <option value="price-asc">Сначала дешевле</option>
+                <option value="price-desc">Сначала дороже</option>
+                <option value="weight-asc">По массе (легче)</option>
+                <option value="power-desc">По мощности (выше)</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="catalog-grid" class="catalog-grid"></div>
+
+          <div id="catalog-empty" class="empty-state" hidden>
+            <h3 style="font-size:1.3rem;">По этим параметрам машин нет</h3>
+            <p class="field__hint">Попробуйте ослабить фильтр по массе или снять галочку наличия на стоянке.</p>
+            <button class="btn btn--dark btn--sm" type="button" data-reset-filters>Показать весь каталог</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div>
+          <div class="site-footer__brand">Валдай Техника</div>
+          <p class="site-footer__desc">Продажа, аренда и выездное обслуживание мини-экскаваторов, мини-погрузчиков и навесного оборудования.</p>
+        </div>
+        <div>
+          <div class="site-footer__head">Разделы</div>
+          <ul class="site-footer__list">
+            <li><a href="catalog.html">Каталог машин</a></li>
+            <li><a href="attachments.html">Навесное оборудование</a></li>
+            <li><a href="item.html?id=vt-ex26">Карточка ВТ-ЭК 26</a></li>
+            <li><a href="service.html">Сервис и регламенты ТО</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="site-footer__head">По классам</div>
+          <ul class="site-footer__list">
+            <li><a href="catalog.html?cat=mini-excavator">Мини-экскаваторы</a></li>
+            <li><a href="catalog.html?cat=skid-steer">Колёсные погрузчики</a></li>
+            <li><a href="catalog.html?cat=track-loader">Гусеничные погрузчики</a></li>
+            <li><a href="catalog.html?cat=compact-front">Фронтальные и телескопы</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="site-footer__head">Площадка (демо)</div>
+          <ul class="site-footer__list">
+            <li><a href="tel:+78162604819">+7 (8162) 60-48-19</a></li>
+            <li><a href="mailto:sales@valday-demo.ru">sales@valday-demo.ru</a></li>
+            <li><a href="contacts.html">Сырковское шоссе, уч. 14Б</a></li>
+            <li>Пн–Сб 08:30–19:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>Демонстрационный макет для портфолио — Yabl1ch Studio. Все контакты, адреса и реквизиты вымышлены.</span>
+        <span>© 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="cart-dialog" class="cart-dialog" closedby="any" aria-labelledby="cart-dialog-title">
+    <div class="cart-dialog__head">
+      <h2 id="cart-dialog-title" class="cart-dialog__title">Смета запроса</h2>
+      <button class="cart-dialog__close" type="button" data-close-cart aria-label="Закрыть смету">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="cart-items" class="cart-dialog__body"></div>
+    <div class="cart-dialog__foot">
+      <div class="cart-total">
+        <span>Итого по смете</span>
+        <strong id="cart-total-sum">0 ₽</strong>
+      </div>
+      <form id="cart-checkout-form" action="contacts.html" method="post" data-demo-form>
+        <input type="hidden" id="cart-order-summary" name="order_summary" value="">
+        <div class="field" style="margin-block-end:10px;">
+          <label class="field__label" for="cart-phone">Телефон для расчёта доставки</label>
+          <input class="field__input" type="tel" id="cart-phone" name="phone" required pattern="[\d\+\-\(\)\s]{10,20}" inputmode="tel" autocomplete="tel" data-error="cart-phone-err">
+          <span id="cart-phone-err" class="field__error">Укажите телефон от 10 цифр.</span>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr auto; gap:8px;">
+          <button class="btn btn--primary" type="submit">Отправить смету</button>
+          <button class="btn btn--outline" type="button" id="cart-clear-btn" hidden>Очистить</button>
+        </div>
+        <div class="form-status" data-form-status role="status" hidden></div>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="assets/js/vendor/lenis.min.js" defer></script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

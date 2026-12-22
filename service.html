@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Выездной сервис, запчасти и регламенты ТО — Валдай Техника</title>
+  <meta name="description" content="Обслуживание мини-экскаваторов и погрузчиков на объекте: диагностика гидравлики, расходники со склада и таблица регламентов ТО.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к разделу сервиса</a>
+
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <a class="brand" href="index.html">
+        <img class="brand__mark" src="assets/img/favicon.svg" alt="" width="36" height="36">
+        <span class="brand__text">
+          <span class="brand__name">Валдай Техника</span>
+          <span class="brand__sub">мини-спецтехника · демо</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <button class="site-nav__toggle" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <span>Меню</span>
+        </button>
+        <ul id="site-menu" class="site-nav__list" popover="auto">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="attachments.html">Навесное</a></li>
+          <li><a class="site-nav__link" href="item.html?id=vt-ex26">Карточка</a></li>
+          <li><a class="site-nav__link" href="service.html" aria-current="page">Сервис</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="masthead__actions">
+        <a class="masthead__phone" href="tel:+78162604819">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.86 19.86 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.69A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>+7 (8162) 60-48-19</span>
+        </a>
+        <button class="cart-trigger" type="button" data-open-cart>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <path d="M3 6h18"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-trigger__label">Смета</span>
+          <span class="cart-trigger__count" data-cart-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="service-heading" class="page-head">
+      <div class="wrap">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span aria-hidden="true">/</span>
+          <span>Сервис и запчасти</span>
+        </nav>
+        <div class="page-head__row">
+          <h1 class="page-head__title">Выездной сервис и ремзона</h1>
+          <p class="page-head__lead">
+            Мелкое ТО, замену фильтров, ремонт БРС и диагностику насосов выполняем прямо на объекте. Крупные узлы — бортовые редукторы, гидрораспределители и втулки стрелы — разбираем в закрытом боксе.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="field-crew" class="field-crew">
+      <div class="wrap field-crew__grid">
+        <figure class="field-crew__photo reveal-block" style="margin:0;">
+          <img src="assets/img/service-bay.jpg" alt="Механик проводит выездную проверку гидравлики и ковша экскаватора" width="1280" height="800">
+        </figure>
+
+        <div class="reveal-block">
+          <span class="eyebrow">Оснащение бригад</span>
+          <h2 class="section-head__title" style="margin-block:10px 18px;">Что привозим с собой на выезд</h2>
+          <ul class="service-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              <span>Мобильный стенд манометров и расходомер для замера реального давления и утечек в контуре хода и рабочего оборудования.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+              <span>Комплект фильтров на 50, 250 и 500 моточасов, уплотнительные кольца BSP/ORFS и ходовые типоразмеры рукавов высокого давления.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              <span>Азотная станция для зарядки гидроаккумуляторов гидромолотов ВТ-М 35 / ВТ-М 68 и проверки давления в газовой камере.</span>
+            </li>
+          </ul>
+          <div style="margin-block-start:22px;">
+            <a class="btn btn--primary" href="#service-request">Записать машину на ТО</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="spares-desk" class="spares-desk">
+      <div class="wrap">
+        <div class="section-head reveal-block">
+          <span class="eyebrow eyebrow--light">Склад расходников (демо)</span>
+          <h2 class="section-head__title section-head__title--light">Узлы, которые держим на полке</h2>
+        </div>
+
+        <div class="spares-desk__grid reveal-block">
+          <div class="spares-cell">
+            <h3 class="spares-cell__title">Фильтры и масла</h3>
+            <p class="spares-cell__text">Гидравлическое HVLP 46, моторные масла 10W-40 / 15W-40, воздушные, топливные и сливные картриджи под ходовые дизели.</p>
+          </div>
+          <div class="spares-cell">
+            <h3 class="spares-cell__title">Гусеницы и катки</h3>
+            <p class="spares-cell__text">Резиновые ленты 230, 300 и 400 мм, ведущие звёздочки, натяжные ленивцы и опорные ролики с уплотнениями.</p>
+          </div>
+          <div class="spares-cell">
+            <h3 class="spares-cell__title">Пальцы и коронки</h3>
+            <p class="spares-cell__text">Калёные пальцы 30–40 мм, бронзовые и стальные втулки стрелы, адаптеры, зубья ковша и сменные пики молота.</p>
+          </div>
+          <div class="spares-cell">
+            <h3 class="spares-cell__title">Гидравлика и БРС</h3>
+            <p class="spares-cell__text">Муфты плоского типа Flat-Face, ремкомплекты гидроцилиндров, пропорциональные клапаны и сальники бортовых редукторов.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="service-schedule" class="specs-section">
+      <div class="wrap">
+        <div class="section-head section-head--split reveal-block">
+          <div>
+            <span class="eyebrow">Периодичность работ</span>
+            <h2 class="section-head__title">Регламенты технического обслуживания</h2>
+          </div>
+          <p class="section-head__note">
+            Условная сетка работ и расценок для демонстрационного каталога. На практике интервал корректируется при постоянной работе с гидромолотом или в пыли.
+          </p>
+        </div>
+
+        <div tabindex="0" role="region" aria-labelledby="to-caption" class="table-wrap reveal-block">
+          <table class="data-table data-table--stack">
+            <caption id="to-caption">Регламентное ТО мини-экскаваторов и мини-погрузчиков (демо-тарифы)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Интервал / вид</th>
+                <th scope="col">Двигатель</th>
+                <th scope="col">Гидравлика</th>
+                <th scope="col">Ходовая и пальцы</th>
+                <th scope="col">Время</th>
+                <th scope="col">Ориентир (демо)</th>
+              </tr>
+            </thead>
+            <tbody id="service-schedule-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="service-request" class="brief">
+      <div class="wrap brief__grid">
+        <div class="brief__aside reveal-block">
+          <span class="eyebrow">Запись в бокс или выезд</span>
+          <h2 class="section-head__title">Опишите симптом или наработку</h2>
+          <p class="section-head__note">
+            Для подбора расходников укажите модель машины, серийный номер таблички и текущие моточасы. Демо-телефон мастера: +7 (8162) 60-48-24.
+          </p>
+        </div>
+
+        <form class="brief__form reveal-block" action="contacts.html" method="post" data-demo-form aria-labelledby="srv-form-title">
+          <h3 id="srv-form-title" style="font-size:1.3rem; margin-block-end:16px;">Заявка на сервисную службу</h3>
+          <div class="field--inline field">
+            <div class="field">
+              <label class="field__label" for="srv-model">Модель и моточасы</label>
+              <input class="field__input" type="text" id="srv-model" name="model" required minlength="2" data-error="srv-model-err">
+              <span id="srv-model-err" class="field__error">Укажите модель машины.</span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="srv-phone">Телефон механика / прораба</label>
+              <input class="field__input" type="tel" id="srv-phone" name="phone" required pattern="[\d\+\-\(\)\s]{10,20}" inputmode="tel" autocomplete="tel" data-error="srv-phone-err">
+              <span id="srv-phone-err" class="field__error">Введите номер от 10 цифр.</span>
+            </div>
+          </div>
+          <div class="field">
+            <label class="field__label" for="srv-kind">Вид обращения</label>
+            <select class="field__select" id="srv-kind" name="kind">
+              <option value="to">Плановое ТО (50 / 250 / 500 / 1000 м/ч)</option>
+              <option value="field">Аварийный выезд на объект</option>
+              <option value="parts">Подбор фильтров, пальцев или РВД</option>
+              <option value="hammer">Заправка / ремонт гидромолота</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="srv-note">Описание задачи</label>
+            <textarea class="field__textarea" id="srv-note" name="note"></textarea>
+          </div>
+          <button class="btn btn--primary" type="submit">Передать в сервис (демо)</button>
+          <div class="form-status" data-form-status role="status" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div>
+          <div class="site-footer__brand">Валдай Техника</div>
+          <p class="site-footer__desc">Продажа, аренда и выездное обслуживание мини-экскаваторов, мини-погрузчиков и навесного оборудования.</p>
+        </div>
+        <div>
+          <div class="site-footer__head">Разделы</div>
+          <ul class="site-footer__list">
+            <li><a href="catalog.html">Каталог машин</a></li>
+            <li><a href="attachments.html">Навесное оборудование</a></li>
+            <li><a href="item.html?id=vt-ex26">Карточка ВТ-ЭК 26</a></li>
+            <li><a href="service.html">Сервис и регламенты ТО</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="site-footer__head">По классам</div>
+          <ul class="site-footer__list">
+            <li><a href="catalog.html?cat=mini-excavator">Мини-экскаваторы</a></li>
+            <li><a href="catalog.html?cat=skid-steer">Колёсные погрузчики</a></li>
+            <li><a href="catalog.html?cat=track-loader">Гусеничные погрузчики</a></li>
+            <li><a href="catalog.html?cat=compact-front">Фронтальные и телескопы</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="site-footer__head">Площадка (демо)</div>
+          <ul class="site-footer__list">
+            <li><a href="tel:+78162604819">+7 (8162) 60-48-19</a></li>
+            <li><a href="mailto:sales@valday-demo.ru">sales@valday-demo.ru</a></li>
+            <li><a href="contacts.html">Сырковское шоссе, уч. 14Б</a></li>
+            <li>Пн–Сб 08:30–19:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>Демонстрационный макет для портфолио — Yabl1ch Studio. Все контакты, адреса и реквизиты вымышлены.</span>
+        <span>© 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="cart-dialog" class="cart-dialog" closedby="any" aria-labelledby="cart-dialog-title">
+    <div class="cart-dialog__head">
+      <h2 id="cart-dialog-title" class="cart-dialog__title">Смета запроса</h2>
+      <button class="cart-dialog__close" type="button" data-close-cart aria-label="Закрыть смету">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="cart-items" class="cart-dialog__body"></div>
+    <div class="cart-dialog__foot">
+      <div class="cart-total">
+        <span>Итого по смете</span>
+        <strong id="cart-total-sum">0 ₽</strong>
+      </div>
+      <form id="cart-checkout-form" action="contacts.html" method="post" data-demo-form>
+        <input type="hidden" id="cart-order-summary" name="order_summary" value="">
+        <div class="field" style="margin-block-end:10px;">
+          <label class="field__label" for="cart-phone">Телефон для расчёта доставки</label>
+          <input class="field__input" type="tel" id="cart-phone" name="phone" required pattern="[\d\+\-\(\)\s]{10,20}" inputmode="tel" autocomplete="tel" data-error="cart-phone-err">
+          <span id="cart-phone-err" class="field__error">Укажите телефон от 10 цифр.</span>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr auto; gap:8px;">
+          <button class="btn btn--primary" type="submit">Отправить смету</button>
+          <button class="btn btn--outline" type="button" id="cart-clear-btn" hidden>Очистить</button>
+        </div>
+        <div class="form-status" data-form-status role="status" hidden></div>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="assets/js/vendor/lenis.min.js" defer></script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

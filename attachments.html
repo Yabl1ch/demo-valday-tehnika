@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Навесное оборудование — Валдай Техника</title>
+  <meta name="description" content="Ковши, гидромолоты, паллетные вилы, отвалы и ямобуры для мини-экскаваторов и мини-погрузчиков с продажей и арендой по сменам.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к каталогу навесного</a>
+
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <a class="brand" href="index.html">
+        <img class="brand__mark" src="assets/img/favicon.svg" alt="" width="36" height="36">
+        <span class="brand__text">
+          <span class="brand__name">Валдай Техника</span>
+          <span class="brand__sub">мини-спецтехника · демо</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <button class="site-nav__toggle" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <span>Меню</span>
+        </button>
+        <ul id="site-menu" class="site-nav__list" popover="auto">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="attachments.html" aria-current="page">Навесное</a></li>
+          <li><a class="site-nav__link" href="item.html?id=vt-ex26">Карточка</a></li>
+          <li><a class="site-nav__link" href="service.html">Сервис</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="masthead__actions">
+        <a class="masthead__phone" href="tel:+78162604819">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.86 19.86 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.69A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>+7 (8162) 60-48-19</span>
+        </a>
+        <button class="cart-trigger" type="button" data-open-cart>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <path d="M3 6h18"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-trigger__label">Смета</span>
+          <span class="cart-trigger__count" data-cart-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="rig-heading" class="page-head">
+      <div class="wrap">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span aria-hidden="true">/</span>
+          <span>Навесное оборудование</span>
+        </nav>
+        <div class="page-head__row">
+          <h1 class="page-head__title">Ковши, молоты, вилы и ямобуры</h1>
+          <p class="page-head__lead">
+            Одна базовая машина заменяет три бригады, если под неё подобраны пальцы, РВД и быстросъём. Все позиции ниже можно купить или взять на несколько смен.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="rig-catalog" class="rig-catalog">
+      <div class="wrap">
+        <div class="reveal-block" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; margin-block-end:26px;">
+          <div class="picker__bar" style="margin:0;" role="group" aria-label="Тип навесного оборудования">
+            <button class="job-tab" type="button" data-att-cat="all" aria-pressed="true">Всё (10)</button>
+            <button class="job-tab" type="button" data-att-cat="buckets" aria-pressed="false">Ковши</button>
+            <button class="job-tab" type="button" data-att-cat="breakers" aria-pressed="false">Гидромолоты</button>
+            <button class="job-tab" type="button" data-att-cat="forks" aria-pressed="false">Вилы и отвал</button>
+            <button class="job-tab" type="button" data-att-cat="augers" aria-pressed="false">Ямобуры</button>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:12px;">
+            <label class="sr-only" for="att-search">Поиск навесного оборудования</label>
+            <input class="field__input" type="search" id="att-search" placeholder="Поиск по коду или диаметру" style="inline-size:min(100%, 260px); min-block-size:44px;" autocorrect="off" autocapitalize="none" spellcheck="false">
+            <span id="att-count" class="mono" style="font-size:0.82rem; color:var(--ink-mute);">Позиций: 10 из 10</span>
+          </div>
+        </div>
+
+        <div id="rig-grid" class="rig-grid reveal-block"></div>
+      </div>
+    </section>
+
+    <section id="rig-banner" class="yard-stock" style="padding-block:clamp(46px, 5.5vw, 72px);">
+      <div class="wrap" style="display:grid; gap:24px; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); align-items:center;">
+        <div class="reveal-block">
+          <span class="eyebrow eyebrow--light">Подгонка БРС и переходников</span>
+          <h2 class="section-head__title section-head__title--light" style="margin-block-start:10px;">Не знаете посадку на свою машину?</h2>
+          <p class="section-head__note section-head__note--light" style="margin-block-start:12px;">
+            Измерьте диаметр пальцев, ширину рукояти между ушами и расстояние по центрам осей. Механик проверит совместимость плиты Bob-Tach, евро-рамки или пальцевой серьги и обожмёт рукава нужной длины.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px; margin-block-start:22px;">
+            <a class="btn btn--primary" href="service.html">Перейти в раздел сервиса</a>
+            <a class="btn btn--outline-light" href="catalog.html">Подобрать базовую машину</a>
+          </div>
+        </div>
+        <figure class="reveal-block" style="margin:0; border:1px solid var(--rule-inverse); overflow:hidden; border-radius:var(--radius-xs);">
+          <img src="assets/img/attachments-bench.jpg" alt="Гидромолот с рукавами высокого давления и сменной пикой на площадке" width="1200" height="900" style="inline-size:100%; aspect-ratio:4/3; object-fit:cover;" loading="lazy">
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div>
+          <div class="site-footer__brand">Валдай Техника</div>
+          <p class="site-footer__desc">Продажа, аренда и выездное обслуживание мини-экскаваторов, мини-погрузчиков и навесного оборудования.</p>
+        </div>
+        <div>
+          <div class="site-footer__head">Разделы</div>
+          <ul class="site-footer__list">
+            <li><a href="catalog.html">Каталог машин</a></li>
+            <li><a href="attachments.html">Навесное оборудование</a></li>
+            <li><a href="item.html?id=vt-ex26">Карточка ВТ-ЭК 26</a></li>
+            <li><a href="service.html">Сервис и регламенты ТО</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="site-footer__head">По классам</div>
+          <ul class="site-footer__list">
+            <li><a href="catalog.html?cat=mini-excavator">Мини-экскаваторы</a></li>
+            <li><a href="catalog.html?cat=skid-steer">Колёсные погрузчики</a></li>
+            <li><a href="catalog.html?cat=track-loader">Гусеничные погрузчики</a></li>
+            <li><a href="catalog.html?cat=compact-front">Фронтальные и телескопы</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="site-footer__head">Площадка (демо)</div>
+          <ul class="site-footer__list">
+            <li><a href="tel:+78162604819">+7 (8162) 60-48-19</a></li>
+            <li><a href="mailto:sales@valday-demo.ru">sales@valday-demo.ru</a></li>
+            <li><a href="contacts.html">Сырковское шоссе, уч. 14Б</a></li>
+            <li>Пн–Сб 08:30–19:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>Демонстрационный макет для портфолио — Yabl1ch Studio. Все контакты, адреса и реквизиты вымышлены.</span>
+        <span>© 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="cart-dialog" class="cart-dialog" closedby="any" aria-labelledby="cart-dialog-title">
+    <div class="cart-dialog__head">
+      <h2 id="cart-dialog-title" class="cart-dialog__title">Смета запроса</h2>
+      <button class="cart-dialog__close" type="button" data-close-cart aria-label="Закрыть смету">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="cart-items" class="cart-dialog__body"></div>
+    <div class="cart-dialog__foot">
+      <div class="cart-total">
+        <span>Итого по смете</span>
+        <strong id="cart-total-sum">0 ₽</strong>
+      </div>
+      <form id="cart-checkout-form" action="contacts.html" method="post" data-demo-form>
+        <input type="hidden" id="cart-order-summary" name="order_summary" value="">
+        <div class="field" style="margin-block-end:10px;">
+          <label class="field__label" for="cart-phone">Телефон для расчёта доставки</label>
+          <input class="field__input" type="tel" id="cart-phone" name="phone" required pattern="[\d\+\-\(\)\s]{10,20}" inputmode="tel" autocomplete="tel" data-error="cart-phone-err">
+          <span id="cart-phone-err" class="field__error">Укажите телефон от 10 цифр.</span>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr auto; gap:8px;">
+          <button class="btn btn--primary" type="submit">Отправить смету</button>
+          <button class="btn btn--outline" type="button" id="cart-clear-btn" hidden>Очистить</button>
+        </div>
+        <div class="form-status" data-form-status role="status" hidden></div>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="assets/js/vendor/lenis.min.js" defer></script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>
